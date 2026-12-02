@@ -1,0 +1,21 @@
+{
+  "name": "KOLNOA Glow",
+  "version": "1.1.1-portable",
+  "width": 1080,
+  "height": 1920,
+  "fps": 24,
+  "font": "Rubik Black",
+  "font_path": "assets/fonts/Rubik-900.ttf",
+  "baseline": 1240,
+  "center": 540,
+  "scale": 0.9602999999999999,
+  "delay_frames": 1,
+  "white": "#FFFFFF",
+  "yellow": "#FFE800",
+  "logo_width": 260.2325581395349,
+  "logo_y": 64,
+  "logo_x": 56,
+  "logo_crop_height": null,
+  "logo_ai": false,
+  "inline_logo_ratio": 5.375
+}
